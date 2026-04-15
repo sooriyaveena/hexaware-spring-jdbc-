@@ -1,0 +1,5 @@
+# Created at 2026-04-15T16:06:27.575
+Boot Manifest-JAR contains absolute paths in classpath 'D:\Hexaware\Hexaware Java+FSD\Day7\SpringCorecrud\bank\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+
